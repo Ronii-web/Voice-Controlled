@@ -238,7 +238,7 @@ When the requested word appears multiple times on screen:
 ## Project Structure
 
 ```text
-VoiceControl-Android/
+Voice-Controlled/
 ├── app/src/main/
 │   ├── assets/
 │   │   ├── vad/silero_vad.onnx
