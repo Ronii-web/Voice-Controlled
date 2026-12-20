@@ -121,8 +121,8 @@ adb install -r VoiceControl.apk
 Requirements: **JDK 17 or 21**, **Android SDK (compileSdk 35)**, **Gradle 8.14+** (or Android Studio).
 
 ```bash
-git clone https://github.com/Rounik2-o/Offline-Voice_controled_Android.git
-cd Offline-Voice_controled_Android
+git clone https://github.com/Ronii-web/Voice-Controlled.git
+cd Voice-Controlled
 ./download_models.sh
 gradle testDebugUnitTest assembleDebug
 ```
