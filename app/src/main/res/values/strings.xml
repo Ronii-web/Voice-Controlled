@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VoiceControl</string>
+    <string name="accessibility_service_label">VoiceControl Navigation Service</string>
+    <string name="accessibility_service_description">Allows offline voice commands to perform Home, Back, Recent Apps, swipes, scrolling, and activate visible screen text with duplicate-match selection.</string>
+</resources>
